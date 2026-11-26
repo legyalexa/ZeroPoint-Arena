@@ -1,0 +1,6 @@
+{
+  "name": "ZeroPoint Arena — Tactical 3D FFA FPS",
+  "description": "Fast-paced 3D online multiplayer tactical first-person shooter with 64Hz server-authoritative netcode, AI bots, counter-strafing gunplay, and 5-minute Free-For-All Deathmatch.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
